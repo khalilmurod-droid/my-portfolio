@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khalilullakh | Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --text-color: #c9d1d9;
+            --accent-color: #58a6ff;
+            --card-bg: #161b22;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid #30363d;
+        }
+
+        h1 {
+            color: var(--accent-color);
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        .username {
+            text-align: center;
+            display: block;
+            font-weight: bold;
+            color: #8b949e;
+            margin-bottom: 25px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .service-item {
+            background: #21262d;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent-color);
+            font-size: 0.9em;
+        }
+
+        .contact-section {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .btn {
+            text-decoration: none;
+            color: white;
+            background: #238636;
+            padding: 12px;
+            border-radius: 6px;
+            text-align: center;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #2ea043;
+        }
+
+        .btn.insta { background: #e1306c; }
+        .btn.tg { background: #0088cc; }
+
+        .languages {
+            margin-top: 20px;
+            font-size: 0.85em;
+            color: #8b949e;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Khalilullakh</h1>
+    <span class="username">@khalilullakh</span>
+
+    <div class="services">
+        <div class="service-item"><b>💻 Dasturlash</b><br>Bot yaratish & Organise</div>
+        <div class="service-item"><b>🎬 Motion Design</b><br>After Effects (Ae)</div>
+        <div class="service-item"><b>📈 Trading</b><br>Birja va Tahlil</div>
+        <div class="service-item"><b>📱 SMM Marketing</b><br>Brendni rivojlantirish</div>
+        <div class="service-item"><b>🌐 Web Dev</b><br>HTML & CSS</div>
+    </div>
+
+    <div class="contact-section">
+        <a href="https://t.me/khalilullakh" class="btn tg">Telegram: @khalilullakh</a>
+        <a href="https://t.me/khalilundevbot" class="btn tg">Murojaat Bot: @khalilundevbot</a>
+        <a href="https://instagram.com/Saudia_khalilbek" class="btn insta">Instagram: Saudia_khalilbek</a>
+    </div>
+
+    <div class="languages">
+        🌐 English | Russian | Uzbek | HTML
+    </div>
+</div>
+
+</body>
+</html>
